@@ -63,13 +63,5 @@ Full-stack and mobile developer based in **Ludhiana, India**, building **React N
 
 ---
 
-### 🚀 Featured Projects
 
-| Project | Description | Tech | Links |
-| :--- | :--- | :--- | :--- |
-| **StateGlyph** | Open-source React icon system with 31 typed icons, named interface states, accessible labels, reduced-motion support, and a CLI that copies editable components into your app. | `TypeScript` `React` `Next.js` `CLI` `Vitest` | [Repo](https://github.com/kamalhara/StateGlyph) · [Live](https://stateglyph.js.org/) |
-| **Spotus** | Location-aware social app with nearby/global rooms, geohash search, real-time chat, reactions, signed media uploads, push notifications, DM requests, and moderation tools. | `React Native` `Expo` `Firebase` `Clerk` `Express` `Cloudinary` | [Repo](https://github.com/kamalhara/spotus) · [Details](https://kamalhara.me/project/spotus) |
-| **Productify** | Product discovery platform with maker listing workflows, search/filter/sort, ratings, comments, and SSR detail pages with protected maker actions. | `Next.js` `Tailwind` `Express` `Drizzle` `PostgreSQL` `Clerk` | [Repo](https://github.com/kamalhara/productify) · [Live](https://productify-pied.vercel.app/) |
-
----
 
